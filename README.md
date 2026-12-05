@@ -3,7 +3,7 @@
 A robust C++17 automated engineering solver and diagnostic tool for power transmission shafts subjected to complex multi-axial loading combinations. This software calculates theoretical required outer and inner diameters, evaluates standardized sizes against physical constraints, and outputs high-fidelity terminal reports detailing the exact mechanical governing failure mode.
 
 ##  Directory Structure
-
+ 
 ```text
 ├── README.md
 ├── build.bat
